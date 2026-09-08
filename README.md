@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Minh 👋
+# [Hi, I'm Minh 👋](https://buiminh.com)
 
 ### Full-Stack Developer · Android Engineer · Product-minded Builder
 
-I build thoughtful mobile apps and scalable web products — from native Android
+I build thoughtful mobile apps and scalable web products - from native Android
 experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-buiminh.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://buiminh.com)
@@ -14,7 +14,6 @@ experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 </div>
 
 ## About me
-
 - 📱 Android Developer at LUTECH DIGITAL, based in Da Nang, Vietnam
 - 🧠 Interested in mobile engineering, full-stack systems, AI, and product design
 - 🎓 Valedictorian in Computer Science at the University of Greenwich, GPA 3.9/4.0
@@ -23,8 +22,8 @@ experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 - 🤝 Open to mobile, full-stack, and product-oriented opportunities
 
 ## What I'm working on
-
-- Building Opportunity Engine, an AI-powered platform that turns days of app-market research into minutes of structured analysis
+- Building [WeFated](https://wefated.com), a values-based dating platform for Vietnamese users, focused on genuine compatibility over swiping
+- Building [Opportunity Engine](https://champion.buiminh.com), an AI-powered platform that turns days of app-market research into minutes of structured analysis
 - Building modern Android apps with Kotlin, Jetpack Compose, MVI/MVVM, and Clean Architecture
 - Creating full-stack products with Next.js, TypeScript, .NET, PostgreSQL, and Firebase
 - Exploring practical AI integrations that reduce manual work and support better decisions
@@ -34,6 +33,7 @@ experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [WeFated](https://wefated.com) | A dating platform for Vietnamese users, matching people based on compatibility and shared values | Next.js, TypeScript, Supabase, webhook |
 | [Palm Line Detection](https://github.com/buiminhdn/Palm-Line-Detection-App) | Detects three major palm lines entirely on-device, with private image processing and visualized results | Kotlin, Jetpack Compose, LiteRT, Hilt, Coroutines |
 | [Personal Tracker](https://github.com/buiminhdn/web-personal_tracker) | A minimal Bento-style dashboard for tasks, notes, and habits with local-first storage | React 19, TypeScript, Tailwind CSS, Vite |
 | [Work Attendance Reminder](https://github.com/buiminhdn/app-clockmark) | An offline Android app for check-in reminders and monthly attendance tracking | Kotlin, Jetpack Compose, Room, DataStore, WorkManager |
@@ -45,7 +45,6 @@ experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 ## Tech stack
 
 ### Mobile
-
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
@@ -53,7 +52,6 @@ experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
 ### Web and backend
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -62,7 +60,6 @@ experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Cloud, quality, and workflow
-
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
@@ -80,7 +77,6 @@ I care about maintainable architecture, accessible interfaces, performance,
 privacy, and the small details that make software pleasant to use.
 
 ## Highlights
-
 - 🏆 Valedictorian of the Computing Department — University of Greenwich
 - 🎖️ Six-time Top 3 Student of the Semester and four-time Best Subject Student
 - ☁️ AWS Certified Cloud Practitioner
@@ -97,7 +93,5 @@ opportunities to build useful software together.
 - Email: [buiminhdn22@gmail.com](mailto:buiminhdn22@gmail.com)
 
 <div align="center">
-
 <sub>Building useful software with care — from Da Nang, Vietnam.</sub>
-
 </div>
