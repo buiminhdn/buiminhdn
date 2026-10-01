@@ -27,7 +27,6 @@ experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 - Building modern Android apps with Kotlin, Jetpack Compose, MVI/MVVM, and Clean Architecture
 - Creating full-stack products with Next.js, TypeScript, .NET, PostgreSQL, and Firebase
 - Exploring practical AI integrations that reduce manual work and support better decisions
-- Developing lightweight, privacy-friendly utilities through [Marcus Labs](https://marcus.buiminh.com)
 
 ## Featured projects
 
@@ -40,7 +39,7 @@ experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
 | [Seenic](https://github.com/buiminhdn/Seenic) | A community platform for discovering and sharing real-life relaxing places | Next.js, TypeScript, Firebase |
 | [MYAmie Backend](https://github.com/buiminhdn/myamie_backend) | A modular backend with real-time services, background workers, testing, and AWS integrations | .NET, PostgreSQL, SignalR, xUnit, AWS |
 
-> Explore the live products at [buiminh.com](https://buiminh.com), [Marcus Labs](https://marcus.buiminh.com), and [Android Tools](https://android.buiminh.com).
+> Explore the live products at [buiminh.com](https://buiminh.com), and [Android Tools](https://android.buiminh.com).
 
 ## Tech stack
 
