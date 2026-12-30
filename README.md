@@ -1,96 +1,61 @@
-<div align="center">
+<p align="center">
+  <a href="https://buiminh.com"><img src="assets/hero.svg" width="100%" alt="Bùi Quang Minh, Android and full-stack developer in Da Nang, Vietnam"></a>
+</p>
 
-# [Hi, I'm Minh 👋](https://buiminh.com)
+<p align="center">
+  <a href="https://buiminh.com"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://marcus.buiminh.com"><b>Marcus Labs</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/buiminhdn/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:buiminhdn22@gmail.com"><b>Email</b></a>
+</p>
 
-### Full-Stack Developer · Android Engineer · Product-minded Builder
+I'm an Android developer at Lutech, where I've worked on 25+ apps, from live football scores to AI video. On my own time I design, build and publish Android apps as Marcus Labs, and I make web products that are in real use.
 
-I build thoughtful mobile apps and scalable web products - from native Android
-experiences to full-stack platforms, cloud infrastructure, and AI-powered tools.
+I like owning the whole thing: the database, the API, the screen, and the store page.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-buiminh.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://buiminh.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-buiminhdn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/buiminhdn/)
-[![Email](https://img.shields.io/badge/Email-Let's_talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:buiminhdn22@gmail.com)
+## My apps
 
-</div>
+Free to download, no account needed. Tap one to open it.
 
-## About me
-- 📱 Android Developer at LUTECH DIGITAL, based in Da Nang, Vietnam
-- 🧠 Interested in mobile engineering, full-stack systems, AI, and product design
-- 🎓 Valedictorian in Computer Science at the University of Greenwich, GPA 3.9/4.0
-- ☁️ AWS Certified Cloud Practitioner
-- 🛠️ I enjoy turning real problems into fast, clean, and useful products
-- 🤝 Open to mobile, full-stack, and product-oriented opportunities
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.marcus.translate"><img src="assets/translator.webp" width="808" alt="Offline Translator: text, voice, camera and conversation, without a signal"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.marcus.memory"><img src="assets/memory-calendar.webp" width="400" alt="Memory Calendar: countdowns and photos for the days that matter"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.marcus.clockmark"><img src="assets/clockmark.webp" width="400" alt="Clockmark: work hours, overtime and pay in one tap"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.marcus.brain"><img src="assets/braindrop.webp" width="400" alt="BrainDrop: five questions a day, explained"></a>
+  <a href="https://marcus.buiminh.com"><img src="assets/pawday.webp" width="400" alt="PawDay: care, reminders and health records for every pet"></a>
+</p>
 
-## What I'm working on
-- Building [WeFated](https://wefated.com), a values-based dating platform for Vietnamese users, focused on genuine compatibility over swiping
-- Building [Opportunity Engine](https://champion.buiminh.com), an AI-powered platform that turns days of app-market research into minutes of structured analysis
-- Building modern Android apps with Kotlin, Jetpack Compose, MVI/MVVM, and Clean Architecture
-- Creating full-stack products with Next.js, TypeScript, .NET, PostgreSQL, and Firebase
-- Exploring practical AI integrations that reduce manual work and support better decisions
+<p align="center"><sub>PawDay is on its way to Google Play. The other four are live.</sub></p>
 
-## Featured projects
+## Other things I've built
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [WeFated](https://wefated.com) | A dating platform for Vietnamese users, matching people based on compatibility and shared values | Next.js, TypeScript, Supabase, webhook |
-| [Palm Line Detection](https://github.com/buiminhdn/Palm-Line-Detection-App) | Detects three major palm lines entirely on-device, with private image processing and visualized results | Kotlin, Jetpack Compose, LiteRT, Hilt, Coroutines |
-| [Personal Tracker](https://github.com/buiminhdn/web-personal_tracker) | A minimal Bento-style dashboard for tasks, notes, and habits with local-first storage | React 19, TypeScript, Tailwind CSS, Vite |
-| [Work Attendance Reminder](https://github.com/buiminhdn/app-clockmark) | An offline Android app for check-in reminders and monthly attendance tracking | Kotlin, Jetpack Compose, Room, DataStore, WorkManager |
-| [Seenic](https://github.com/buiminhdn/Seenic) | A community platform for discovering and sharing real-life relaxing places | Next.js, TypeScript, Firebase |
-| [MYAmie Backend](https://github.com/buiminhdn/myamie_backend) | A modular backend with real-time services, background workers, testing, and AWS integrations | .NET, PostgreSQL, SignalR, xUnit, AWS |
+<p align="center">
+  <a href="https://github.com/buiminhdn/MYAmie"><img src="assets/myamie.webp" width="400" alt="MYAmie: community platform for people and local services"></a>
+  <a href="https://samenglishschool.com"><img src="assets/sams-english.webp" width="400" alt="Sam's English School: school website, CRM and lead finder"></a>
+  <a href="https://wefated.com"><img src="assets/wefated.webp" width="400" alt="Wefated: quiet support for people who feel alone"></a>
+  <a href="https://github.com/buiminhdn/Palm-Line-Detection-App"><img src="assets/palm-lines.webp" width="400" alt="Palm Line Detection: on-device vision that reads three palm lines"></a>
+</p>
 
-> Explore the live products at [buiminh.com](https://buiminh.com), and [Android Tools](https://android.buiminh.com).
+- **[MYAmie](https://github.com/buiminhdn/MYAmie)** is my final-year project, with every line written by hand: 49 REST endpoints, real-time chat, background jobs and 171 automated tests.
+- **[Sam's English School](https://samenglishschool.com)** runs its scheduling, invoicing and payroll on a CRM I built alone to replace its spreadsheets.
+- **[Wefated](https://wefated.com)** is a free Vietnamese support site with emergency hotlines, a guided flow for children and a quick exit.
+- **[Palm Line Detection](https://github.com/buiminhdn/Palm-Line-Detection-App)** finds three palm lines with a LiteRT model. The photo never leaves the phone.
 
-## Tech stack
+## What I work with
 
-### Mobile
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+| | |
+| :-- | :-- |
+| **Android** | Kotlin, Jetpack Compose, Coroutines, Hilt, Room, ML Kit |
+| **Web** | TypeScript, React, Next.js, Astro |
+| **Backend** | ASP.NET Core, FastAPI, PostgreSQL, Supabase, Redis, SignalR |
+| **AI** | Claude API, Gemini API, YOLOv8, TensorFlow Lite |
+| **Shipping** | Docker, AWS, Cloudflare, GitHub Actions, Playwright |
 
-### Web and backend
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+## A few things I'm proud of
 
-### Cloud, quality, and workflow
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+- Valedictorian in Computing, University of Greenwich, Da Nang Campus
+- 2nd prize, AI Champion 2026, for co-building a tool that turns days of app-market research into minutes
+- Took an AI palm-reading app's response time from 37.9 s to about 5.5 s
+- IELTS 6.5, and almost a year of teaching English
 
-## How I build
-
-```text
-Understand the problem → Design the experience → Build the system
-→ Test the important paths → Ship → Learn from real usage
-```
-
-I care about maintainable architecture, accessible interfaces, performance,
-privacy, and the small details that make software pleasant to use.
-
-## Highlights
-- 🏆 Valedictorian of the Computing Department — University of Greenwich
-- 🎖️ Six-time Top 3 Student of the Semester and four-time Best Subject Student
-- ☁️ AWS Certified Cloud Practitioner
-- 🤖 Claude Code in Action certified
-- 🚀 Built and shipped products across Android, web, backend, cloud, and AI
-
-## Let's connect
-
-I'm happy to talk about Android, full-stack development, product ideas, or
-opportunities to build useful software together.
-
-- Website: [buiminh.com](https://buiminh.com)
-- LinkedIn: [linkedin.com/in/buiminhdn](https://www.linkedin.com/in/buiminhdn/)
-- Email: [buiminhdn22@gmail.com](mailto:buiminhdn22@gmail.com)
-
-<div align="center">
-<sub>Building useful software with care — from Da Nang, Vietnam.</sub>
-</div>
+<p align="center"><b>Building something? <a href="mailto:buiminhdn22@gmail.com">Let's talk.</a></b></p>
